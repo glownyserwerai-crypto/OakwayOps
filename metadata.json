@@ -1,0 +1,6 @@
+{
+  "name": "Oakway OpsHub",
+  "description": "Multi-site field engineering, automation commissioning, and executive audit portal for Oakway Storage / Pointer Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
